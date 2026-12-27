@@ -41,7 +41,7 @@
 .contact-status-dot {
   width: 9px;
   height: 9px;
-  background: var(--color-text-subtle);
+  background:#37ce65;
   border-radius: 50%;
   box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
 }

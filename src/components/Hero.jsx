@@ -85,7 +85,7 @@ const Hero = () => {
             <Button
               variant="contained"
               className="hero-btn"
-              href="https://drive.google.com/file/d/14Br0y3Hr5jyLf7J5G9W7HDnu5Zkcqzzr/view?usp=sharing"
+              href="https://drive.google.com/file/d/1UK92jP1mOSCtUTvGDgRoQPo44O4po0RD/view"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Download Rajiv Kumar's resume (opens in a new tab)"

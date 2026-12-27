@@ -299,3 +299,200 @@
     font-size: var(--font-size-micro);
   }
 }
+
+
+
+/* =========================================
+   HERO SECTION — MOBILE REFINEMENT
+   ========================================= */
+
+@media (max-width: 760px) {
+
+  #hero.hero-section {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: auto;
+
+    gap: 22px;
+    padding: 34px 20px;
+
+    text-align: center;
+  }
+
+  /* Profile image */
+  #hero .hero-portrait-wrap {
+    width: 104px;
+    height: 104px;
+    flex: 0 0 104px;
+
+    margin: 15px auto;
+  }
+
+  #hero .hero-content {
+    width: 100%;
+    max-width: 380px;
+    min-width: 0;
+  }
+
+  /* Text content */
+  #hero .hero-copy {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  #hero .hero-title {
+    margin: 0;
+    font-size: clamp(26px, 6.5vw, 32px);
+    line-height: 1.2;
+    letter-spacing: -0.045em;
+  }
+
+  #hero .hero-role {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  #hero .hero-meta {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  #hero .hero-description {
+    width: 100%;
+    max-width: 340px;
+    margin: 4px auto 6px;
+
+    font-size: 14px;
+    line-height: 1.65;
+    text-align: center;
+  }
+
+  /* Technology badges */
+  #hero .skill-chips {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+    gap: 8px;
+    margin-top: 2px;
+  }
+
+  #hero .skill-chips li {
+    min-height: 30px;
+    gap: 7px;
+    padding: 0 11px;
+
+    font-size: 11px;
+    border-radius: 30px;
+  }
+
+  #hero .skill-chips svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  /* Action buttons */
+  #hero .hero-cta-wrap {
+    width: 100%;
+    margin-top: 18px;
+  }
+
+  #hero .hero-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+            padding-bottom: 19px;
+  }
+
+  #hero .hero-cta .MuiButton-root {
+    min-height: 42px;
+    padding: 0 17px;
+
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 30px;
+    white-space: nowrap;
+  }
+
+  #hero .scroll-indicator {
+    display: none;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE — 380px AND BELOW
+   ========================================= */
+
+@media (max-width: 380px) {
+
+  #hero.hero-section {
+    gap: 18px;
+    padding: 28px 14px;
+  }
+
+  #hero .hero-portrait-wrap {
+    width: 88px;
+    height: 88px;
+    flex-basis: 88px;
+  }
+
+  #hero .hero-copy {
+    gap: 8px;
+  }
+
+  #hero .hero-title {
+    font-size: 25px;
+  }
+
+  #hero .hero-role {
+    font-size: 12px;
+    white-space: normal;
+  }
+
+  #hero .hero-meta {
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  #hero .hero-description {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  #hero .skill-chips {
+    gap: 6px;
+  }
+
+  #hero .skill-chips li {
+    min-height: 27px;
+    padding-inline: 8px;
+    font-size: 10px;
+  }
+
+  #hero .hero-cta-wrap {
+    margin-top: 12px;
+  }
+
+  #hero .hero-cta {
+    gap: 8px;
+  }
+
+  #hero .hero-cta .MuiButton-root {
+    min-height: 38px;
+    padding-inline: 12px;
+    font-size: 11px;
+  }
+}

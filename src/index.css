@@ -128,11 +128,11 @@ a {
   outline-offset: 3px;
 }
 
-@supports (height: 100svh) {
+/* @supports (height: 100svh) {
   :root {
     --section-height: clamp(360px, calc(100svh - 136px), 820px);
   }
-}
+} */
 
 @media (max-width: 760px) {
   :root {
@@ -145,13 +145,7 @@ a {
   }
 }
 
-@supports (height: 100svh) {
-  @media (max-width: 760px) {
-    :root {
-      --section-height: clamp(360px, calc(100svh - 116px), 720px);
-    }
-  }
-}
+
 
 @media (max-width: 380px) {
   :root {

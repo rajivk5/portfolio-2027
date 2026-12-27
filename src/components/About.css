@@ -20,7 +20,6 @@
 
 .skill-cell {
   min-width: 0;
-  border-bottom: 1px solid var(--color-border);
 }
 
 .skill-tile {
@@ -100,7 +99,11 @@
   height: 100%;
   padding: var(--space-4);
   background:
-    radial-gradient(85% 50% at 20% 100%, rgba(190, 48, 71, 0.08), transparent 80%),
+    radial-gradient(
+      85% 50% at 20% 100%,
+      rgba(190, 48, 71, 0.08),
+      transparent 80%
+    ),
     linear-gradient(135deg, rgba(255, 255, 255, 0.1), transparent 48%),
     var(--color-surface);
   border: 1px solid var(--color-border-strong);
@@ -142,7 +145,8 @@
 
   .skills-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--space-2);
+    height: 48vh;
+    column-gap: 5rem;
   }
 
   .skill-tile {
@@ -158,8 +162,8 @@
   }
 
   .skill-icon svg {
-    width: 16px;
-    height: 16px;
+    width: 30px;
+    height: 30px;
   }
 
   .flat-main #skills .skill-name {
@@ -227,3 +231,6 @@
     -webkit-line-clamp: 3;
   }
 }
+
+
+

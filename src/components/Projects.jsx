@@ -50,7 +50,6 @@ const Projects = () => {
   return (
   <section id="projects" className="projects-section" aria-labelledby="projects-heading">
     <header className="projects-header">
-      <p className="projects-eyebrow">Selected Work</p>
       <h2 id="projects-heading" className="projects-title">Projects</h2>
       <p className="projects-intro">
         Production-style builds across the MERN stack — APIs, interfaces and
@@ -99,7 +98,6 @@ const Projects = () => {
               </div>
 
               <div className="project-body">
-                <p className="project-featured-label">Featured project</p>
                 <h3 id={`project-title-${index}`} className="project-name">
                   <span className="sr-only">Project {index + 1} of {projects.length}: </span>
                   {project.title}
