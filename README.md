@@ -1,70 +1,178 @@
-# Getting Started with Create React App
+# Rajiv Kumar | Developer Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A personal developer portfolio showcasing my professional experience, technical skills, selected projects, and journey as a software developer.
+
+Built with React.js, this portfolio focuses on a modern user experience, responsive layouts, interactive elements, and clean visual design.
+
+## Live Demo
+
+**Portfolio:** https://moreaboutrajiv.netlify.app/
+
+**Repository:** https://github.com/rajivk5/portfolio-2027
+
+## About
+
+I am a MERN Stack Developer with experience in building modern, responsive, and user-friendly web applications.
+
+My primary focus is frontend development using React.js and JavaScript, along with backend development using Node.js, Express.js, and MongoDB.
+
+This portfolio brings together my technical expertise, professional background, education, and selected development projects.
+
+## Features
+
+- Modern and minimal user interface.
+- Fully responsive design.
+- Interactive UI components and animations.
+- Professional introduction and profile.
+- Technical skills and technology stack.
+- Education and professional experience.
+- Selected projects and GitHub repositories.
+- Contact section for professional inquiries.
+- Optimized layouts for desktop, tablet, and mobile devices.
+
+## Tech Stack
+
+### Frontend
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Bootstrap
+- Material UI
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+
+### Animations & UI
+- GSAP
+- Framer Motion
+- ScrollMagic
+- Swiper
+
+### Tools & Platforms
+- Git
+- GitHub
+- VS Code
+- Netlify
+- npm
+
+## Getting Started
+
+Follow these instructions to set up and run the project locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/rajivk5/portfolio-2027.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd portfolio-2027
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm start
+```
+
+**5. Open the application**
+
+Visit the following URL in your browser:
+
+```text
+http://localhost:3000
+```
 
 ## Available Scripts
 
-In the project directory, you can run:
+| Command | Description |
+|---|---|
+| `npm start` | Runs the development server |
+| `npm test` | Runs the test suite |
+| `npm run build` | Creates an optimized production build |
+| `npm run eject` | Ejects the Create React App configuration |
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```text
+portfolio-2027/
+│
+├── public/
+│   └── Static assets
+│
+├── src/
+│   ├── Components/
+│   ├── Pages/
+│   ├── Assets/
+│   ├── Styles/
+│   └── App.js
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── yarn.lock
+└── README.md
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+*Note: The structure above is illustrative. Refer to the actual repository for the current directory organization.*
 
-### `npm test`
+## Deployment
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The portfolio is deployed using Netlify.
 
-### `npm run build`
+**Live Website:** https://moreaboutrajiv.netlify.app/
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+To create a production build locally:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm run build
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The generated production files will be available in the `build/` directory.
 
-### `npm run eject`
+## Developer
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Rajiv Kumar**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+MERN Stack Developer
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+React.js | JavaScript | Node.js | Express.js | MongoDB
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Interested in building scalable web applications, creating engaging user interfaces, and exploring modern web technologies.
 
-## Learn More
+## Connect With Me
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Portfolio:** https://moreaboutrajiv.netlify.app/
+- **LinkedIn:** https://www.linkedin.com/in/rajiv-kumar-574292212/
+- **GitHub:** https://github.com/rajivk5
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## License
 
-### Code Splitting
+This project is maintained as a personal developer portfolio. All rights reserved unless otherwise specified.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+*Designed and developed by Rajiv Kumar.*
