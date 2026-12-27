@@ -1,0 +1,73 @@
+.go-to-top {
+  position: fixed;
+  z-index: 30;
+  right: max(var(--page-gutter), env(safe-area-inset-right));
+  bottom: max(var(--space-5), env(safe-area-inset-bottom));
+  width: 52px;
+  height: 52px;
+}
+
+.go-top-button {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  padding: 0;
+  color: var(--color-text);
+  background: rgba(10, 14, 25, 0.84);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 50%;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.go-top-button:hover {
+  background: rgba(30, 41, 59, 0.94);
+}
+
+.arrow-icon {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.progress-circle {
+  position: absolute;
+  inset: 3px;
+  pointer-events: none;
+}
+
+.circle-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform: rotate(-90deg);
+}
+
+.circle-track,
+.circle-fill {
+  fill: none;
+  stroke-width: 1.8;
+}
+
+.circle-track {
+  stroke: rgba(255, 255, 255, 0.16);
+}
+
+.circle-fill {
+  stroke: var(--color-accent);
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  stroke-linecap: round;
+}
+
+@media (max-width: 380px) {
+  .go-to-top {
+    width: 46px;
+    height: 46px;
+  }
+}

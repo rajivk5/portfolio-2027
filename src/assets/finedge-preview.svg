@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081722"/>
+      <stop offset="1" stop-color="#12323a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8ae3cb"/>
+      <stop offset="1" stop-color="#4fa5b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="32" fill="url(#bg)"/>
+  <circle cx="1020" cy="96" r="220" fill="#3ba990" fill-opacity=".12"/>
+  <rect x="76" y="66" width="1048" height="588" rx="28" fill="#0b1b25" fill-opacity=".82" stroke="#8ae3cb" stroke-opacity=".22" stroke-width="2"/>
+  <text x="120" y="132" fill="#e9faf6" font-family="Arial,sans-serif" font-size="28" font-weight="700">FinEdge</text>
+  <text x="120" y="169" fill="#89a9a7" font-family="Arial,sans-serif" font-size="18">PERSONAL FINANCE · MONTHLY SUMMARY</text>
+  <rect x="120" y="208" width="954" height="138" rx="18" fill="#132a31" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="154" y="254" fill="#9ab9b6" font-family="Arial,sans-serif" font-size="16">TOTAL BALANCE</text>
+  <text x="154" y="310" fill="#effbf8" font-family="Arial,sans-serif" font-size="42" font-weight="700">$8,420.50</text>
+  <rect x="700" y="236" width="156" height="78" rx="14" fill="#1b3d3c"/>
+  <text x="724" y="266" fill="#9ab9b6" font-family="Arial,sans-serif" font-size="14">INCOME</text>
+  <text x="724" y="296" fill="#8ae3cb" font-family="Arial,sans-serif" font-size="22" font-weight="700">$5,240</text>
+  <rect x="874" y="236" width="164" height="78" rx="14" fill="#1b3338"/>
+  <text x="898" y="266" fill="#9ab9b6" font-family="Arial,sans-serif" font-size="14">EXPENSES</text>
+  <text x="898" y="296" fill="#e2c8a9" font-family="Arial,sans-serif" font-size="22" font-weight="700">$2,180</text>
+  <rect x="120" y="376" width="580" height="226" rx="18" fill="#0e242b" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="150" y="418" fill="#d8eeea" font-family="Arial,sans-serif" font-size="18" font-weight="700">SPENDING OVERVIEW</text>
+  <path d="M160 550h500M160 500h500M160 450h500" stroke="#ffffff" stroke-opacity=".07"/>
+  <g fill="url(#accent)">
+    <rect x="196" y="488" width="42" height="62" rx="8"/>
+    <rect x="268" y="462" width="42" height="88" rx="8"/>
+    <rect x="340" y="475" width="42" height="75" rx="8"/>
+    <rect x="412" y="438" width="42" height="112" rx="8"/>
+    <rect x="484" y="456" width="42" height="94" rx="8"/>
+    <rect x="556" y="424" width="42" height="126" rx="8"/>
+  </g>
+  <g fill="#91aaa7" font-family="Arial,sans-serif" font-size="13">
+    <text x="197" y="578">JAN</text><text x="269" y="578">FEB</text><text x="341" y="578">MAR</text>
+    <text x="413" y="578">APR</text><text x="485" y="578">MAY</text><text x="557" y="578">JUN</text>
+  </g>
+  <rect x="722" y="376" width="352" height="226" rx="18" fill="#0e242b" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="752" y="418" fill="#d8eeea" font-family="Arial,sans-serif" font-size="18" font-weight="700">RECENT ACTIVITY</text>
+  <g stroke="#ffffff" stroke-opacity=".08">
+    <path d="M752 454h292M752 504h292M752 554h292"/>
+  </g>
+  <g>
+    <circle cx="774" cy="478" r="13" fill="#1b4a43"/><path d="M768 478h12m-5-5 5 5-5 5" stroke="#8ae3cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="774" cy="528" r="13" fill="#453632"/><path d="M768 528h12m-5-5 5 5-5 5" stroke="#e2c8a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="774" cy="578" r="13" fill="#1b4a43"/><path d="M768 578h12m-5-5 5 5-5 5" stroke="#8ae3cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#b9ceca" font-family="Arial,sans-serif" font-size="14">
+    <text x="800" y="474">Monthly salary</text><text x="800" y="492" fill="#84cdbb">+$3,800</text>
+    <text x="800" y="524">Groceries</text><text x="800" y="542" fill="#d3b49b">−$126</text>
+    <text x="800" y="574">Freelance work</text><text x="800" y="592" fill="#84cdbb">+$620</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081525"/>
+      <stop offset="1" stop-color="#142d4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8bdcff"/>
+      <stop offset="1" stop-color="#328bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="32" fill="url(#bg)"/>
+  <circle cx="1020" cy="80" r="220" fill="#1682d4" fill-opacity=".12"/>
+  <rect x="76" y="66" width="1048" height="588" rx="28" fill="#0b1728" fill-opacity=".78" stroke="#8bdcff" stroke-opacity=".25" stroke-width="2"/>
+  <text x="120" y="132" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="3">SMART PARKING</text>
+  <text x="120" y="169" fill="#87a6c5" font-family="Arial,sans-serif" font-size="18">LOT MANAGEMENT SYSTEM</text>
+  <rect x="884" y="101" width="190" height="48" rx="24" fill="#11253a" stroke="#58b9f4" stroke-opacity=".6"/>
+  <circle cx="914" cy="125" r="7" fill="#58d6aa"/>
+  <text x="934" y="132" fill="#cfe9ff" font-family="Arial,sans-serif" font-size="16">SYSTEM ONLINE</text>
+  <rect x="120" y="208" width="286" height="112" rx="18" fill="#13243a" stroke="#ffffff" stroke-opacity=".1"/>
+  <rect x="428" y="208" width="286" height="112" rx="18" fill="#13243a" stroke="#ffffff" stroke-opacity=".1"/>
+  <rect x="736" y="208" width="338" height="112" rx="18" fill="#13243a" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="148" y="250" fill="#91aac4" font-family="Arial,sans-serif" font-size="16">AVAILABLE SPOTS</text>
+  <text x="148" y="294" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="36" font-weight="700">128</text>
+  <text x="456" y="250" fill="#91aac4" font-family="Arial,sans-serif" font-size="16">ACTIVE LOTS</text>
+  <text x="456" y="294" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="36" font-weight="700">12</text>
+  <text x="764" y="250" fill="#91aac4" font-family="Arial,sans-serif" font-size="16">VEHICLES CHECKED IN</text>
+  <text x="764" y="294" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="36" font-weight="700">64</text>
+  <rect x="120" y="350" width="954" height="252" rx="18" fill="#0c1a2a" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="150" y="393" fill="#d9eaff" font-family="Arial,sans-serif" font-size="18" font-weight="700">LOT A · LEVEL 2</text>
+  <text x="150" y="426" fill="#829bb7" font-family="Arial,sans-serif" font-size="14">PARKING SPOT AVAILABILITY</text>
+  <g stroke="#64829e" stroke-opacity=".58" stroke-width="4">
+    <path d="M196 464v100M336 464v100M476 464v100M616 464v100M756 464v100M896 464v100"/>
+  </g>
+  <g fill="#183c59" stroke="#61c9f8" stroke-width="2">
+    <rect x="218" y="477" width="86" height="62" rx="18"/>
+    <rect x="358" y="477" width="86" height="62" rx="18"/>
+    <rect x="638" y="477" width="86" height="62" rx="18"/>
+  </g>
+  <g fill="#102337" stroke="#617c95" stroke-width="2">
+    <rect x="498" y="477" width="86" height="62" rx="18"/>
+    <rect x="778" y="477" width="86" height="62" rx="18"/>
+  </g>
+  <g fill="url(#accent)">
+    <path d="M250 494h22l12 12v17h-46v-17l12-12Z"/>
+    <path d="M390 494h22l12 12v17h-46v-17l12-12Z"/>
+    <path d="M670 494h22l12 12v17h-46v-17l12-12Z"/>
+  </g>
+  <text x="948" y="510" fill="#8bdcff" font-family="Arial,sans-serif" font-size="40" font-weight="700">P</text>
+  <text x="940" y="540" fill="#829bb7" font-family="Arial,sans-serif" font-size="14">PARKING</text>
+</svg>
