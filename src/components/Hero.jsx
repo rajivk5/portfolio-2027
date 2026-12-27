@@ -107,7 +107,7 @@ const Hero = () => {
       <Box className="hero-portrait-wrap">
         <img
           id="dpImg"
-          src="/Assets/icons/dp.png"
+          src="/Assets/icons/dp.webp"
           alt="Rajiv Kumar"
           loading="eager"
         />

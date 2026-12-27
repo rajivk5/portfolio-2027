@@ -1,4 +1,4 @@
-import newsApi from "../assets/news-api.png";
+import newsApi from "../assets/news-api.webp";
 import smartParkingPreview from "../assets/smart-parking-preview.svg";
 import shopSpherePreview from "../assets/shopsphere-preview.svg";
 import finEdgePreview from "../assets/finedge-preview.svg";
